@@ -1,0 +1,19 @@
+# Node dependencies (if any)
+node_modules/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.sln
+
+# Environment
+.env
+.env.local
